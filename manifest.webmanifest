@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "Ростлогистик",
+  "short_name": "Ростлогистик",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f3",
+  "theme_color": "#14382e",
+  "icons": [{"src":"./rostlogistik-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
